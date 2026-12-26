@@ -1,6 +1,6 @@
 [project]
 name = "comfyui-wan-alpha-plusplus"
-version = "1.0.0"
+version = "1.0.01"
 description = "ComfyUI nodes for Wan-Alpha++ RGBA video: VAE load, conditioning, decode, and save."
 authors = [
   {name = "Wakaura Asaho", email = "onestandaction@gmail.com"}
